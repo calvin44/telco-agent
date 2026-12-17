@@ -15,6 +15,9 @@ class Settings(BaseSettings):
 
     openai_api_key: SecretStr
     openai_model: str = "gpt-6.2-sol"
+    # Reasoning effort for classification calls. "low" is the lowest level gpt-6.2-sol accepts
+    # (it rejects "none" and "minimal"); other models may accept a lower one.
+    openai_analysis_reasoning_effort: str = "low"
     log_level: str = "INFO"
 
 
