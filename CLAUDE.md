@@ -7,6 +7,7 @@ Multilingual customer-service agent (Bahasa Indonesia, English, Mandarin) for a 
 - Test: `uv run pytest`
 - Lint: `uv run ruff check .` (`--fix` to auto-fix)
 - Format: `uv run ruff format .`
+- Type check: `uv run pyright`
 - Run: `uv run uvicorn telco_agent.main:app --reload`
 
 ## Conventions
@@ -21,7 +22,7 @@ Multilingual customer-service agent (Bahasa Indonesia, English, Mandarin) for a 
 Before saying any task is complete, run:
 
 ```
-uv run ruff check . && uv run ruff format --check . && uv run pytest
+uv run ruff check . && uv run ruff format --check . && uv run pyright && uv run pytest
 ```
 
 and report the result.

@@ -19,5 +19,5 @@ uv run python scripts/try_analyze.py "Kenapa tagihan saya bulan ini naik?"
 Tests and lint:
 
 ```sh
-uv run ruff check . && uv run ruff format --check . && uv run pytest
+uv run ruff check . && uv run ruff format --check . && uv run pyright && uv run pytest
 ```

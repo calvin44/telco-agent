@@ -7,11 +7,13 @@ import sys
 
 from telco_agent.analysis import AnalysisError, analyze_message
 
+USAGE = 'Usage: uv run python scripts/try_analyze.py "Kenapa tagihan saya bulan ini naik?"'
+
 
 def main(argv: list[str]) -> int:
     message = " ".join(argv).strip()
     if not message:
-        print(__doc__.strip(), file=sys.stderr)
+        print(USAGE, file=sys.stderr)
         return 2
     try:
         analysis = analyze_message(message)
