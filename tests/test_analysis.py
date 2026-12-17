@@ -20,7 +20,7 @@ from telco_agent.analysis import (
     MessageAnalysis,
     analyze_message,
 )
-from telco_agent.config import Settings
+from telco_agent.config import Settings, get_settings
 
 BILL_QUESTION = "Kenapa tagihan saya bulan ini naik 50 ribu?"
 EXPECTED = MessageAnalysis(
@@ -53,7 +53,7 @@ def _client(**parse_kwargs: Any) -> MagicMock:
 
 @pytest.fixture
 def settings() -> Settings:
-    return Settings(_env_file=None)
+    return get_settings()
 
 
 def test_returns_parsed_analysis(settings: Settings) -> None:

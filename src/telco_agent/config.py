@@ -6,6 +6,7 @@ alongside them, with an `llm_provider` selector choosing which one is active.
 
 from functools import lru_cache
 
+from openai.types.shared import ReasoningEffort
 from pydantic import SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
@@ -17,11 +18,12 @@ class Settings(BaseSettings):
     openai_model: str = "gpt-6.2-sol"
     # Reasoning effort for classification calls. "low" is the lowest level gpt-6.2-sol accepts
     # (it rejects "none" and "minimal"); other models may accept a lower one.
-    openai_analysis_reasoning_effort: str = "low"
+    openai_analysis_reasoning_effort: ReasoningEffort = "low"
     log_level: str = "INFO"
 
 
 @lru_cache
 def get_settings() -> Settings:
     """Return the process-wide settings (cached). Use as a FastAPI dependency."""
-    return Settings()
+    # Fields come from the environment / .env, which pyright can't see.
+    return Settings()  # pyright: ignore[reportCallIssue]
