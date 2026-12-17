@@ -10,6 +10,12 @@ uv sync
 uv run uvicorn telco_agent.main:app --reload
 ```
 
+Try the message analyzer (calls the real OpenAI API):
+
+```sh
+uv run python scripts/try_analyze.py "Kenapa tagihan saya bulan ini naik?"
+```
+
 Tests and lint:
 
 ```sh
