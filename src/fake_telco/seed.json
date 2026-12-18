@@ -1,0 +1,159 @@
+[
+  {
+    "profile": {
+      "customer_id": "C001",
+      "name": "Budi Santoso",
+      "phone": "+6281200000001",
+      "plan": { "name": "Flex 15GB", "monthly_price_idr": 100000 },
+      "status": "active"
+    },
+    "bills": [
+      {
+        "bill_id": "B-C001-2026-09",
+        "period": "2026-09",
+        "issued_date": "2026-10-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 15GB (September 2026)", "amount_idr": 100000 }
+        ],
+        "total_idr": 100000
+      },
+      {
+        "bill_id": "B-C001-2026-10",
+        "period": "2026-10",
+        "issued_date": "2026-11-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 15GB (Oktober 2026)", "amount_idr": 100000 }
+        ],
+        "total_idr": 100000
+      },
+      {
+        "bill_id": "B-C001-2026-11",
+        "period": "2026-11",
+        "issued_date": "2026-12-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 15GB (November 2026)", "amount_idr": 100000 },
+          { "category": "data_overage", "description": "Kelebihan kuota data 6 GB (Rp10.000/GB)", "amount_idr": 60000 }
+        ],
+        "total_idr": 160000
+      }
+    ]
+  },
+  {
+    "profile": {
+      "customer_id": "C002",
+      "name": "Sarah Mitchell",
+      "phone": "+6281200000002",
+      "plan": { "name": "Flex 30GB", "monthly_price_idr": 150000 },
+      "status": "active"
+    },
+    "bills": [
+      {
+        "bill_id": "B-C002-2026-09",
+        "period": "2026-09",
+        "issued_date": "2026-10-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (September 2026)", "amount_idr": 150000 }
+        ],
+        "total_idr": 150000
+      },
+      {
+        "bill_id": "B-C002-2026-10",
+        "period": "2026-10",
+        "issued_date": "2026-11-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (Oktober 2026)", "amount_idr": 150000 }
+        ],
+        "total_idr": 150000
+      },
+      {
+        "bill_id": "B-C002-2026-11",
+        "period": "2026-11",
+        "issued_date": "2026-12-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (November 2026)", "amount_idr": 150000 },
+          { "category": "roaming", "description": "Roaming data - Singapura, 5-12 November 2026", "amount_idr": 350000 }
+        ],
+        "total_idr": 500000
+      }
+    ]
+  },
+  {
+    "profile": {
+      "customer_id": "C003",
+      "name": "Chen Mei Ling",
+      "phone": "+6281200000003",
+      "plan": { "name": "Flex 30GB", "monthly_price_idr": 150000 },
+      "status": "active"
+    },
+    "bills": [
+      {
+        "bill_id": "B-C003-2026-09",
+        "period": "2026-09",
+        "issued_date": "2026-10-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (September 2026)", "amount_idr": 150000 },
+          { "category": "discount", "description": "Promo pelanggan baru 3 bulan (Agustus-Oktober 2026)", "amount_idr": -50000 }
+        ],
+        "total_idr": 100000
+      },
+      {
+        "bill_id": "B-C003-2026-10",
+        "period": "2026-10",
+        "issued_date": "2026-11-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (Oktober 2026)", "amount_idr": 150000 },
+          { "category": "discount", "description": "Promo pelanggan baru 3 bulan (Agustus-Oktober 2026)", "amount_idr": -50000 }
+        ],
+        "total_idr": 100000
+      },
+      {
+        "bill_id": "B-C003-2026-11",
+        "period": "2026-11",
+        "issued_date": "2026-12-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 30GB (November 2026)", "amount_idr": 150000 }
+        ],
+        "total_idr": 150000
+      }
+    ]
+  },
+  {
+    "profile": {
+      "customer_id": "C004",
+      "name": "Dewi Anggraini",
+      "phone": "+6281200000004",
+      "plan": { "name": "Flex 60GB", "monthly_price_idr": 200000 },
+      "status": "active"
+    },
+    "bills": [
+      {
+        "bill_id": "B-C004-2026-09",
+        "period": "2026-09",
+        "issued_date": "2026-10-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 60GB (September 2026)", "amount_idr": 200000 }
+        ],
+        "total_idr": 200000
+      },
+      {
+        "bill_id": "B-C004-2026-10",
+        "period": "2026-10",
+        "issued_date": "2026-11-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 60GB (Oktober 2026)", "amount_idr": 200000 }
+        ],
+        "total_idr": 200000
+      },
+      {
+        "bill_id": "B-C004-2026-11",
+        "period": "2026-11",
+        "issued_date": "2026-12-01",
+        "line_items": [
+          { "category": "base_plan", "description": "Paket Flex 60GB (November 2026)", "amount_idr": 200000 },
+          { "category": "vas", "description": "Langganan Paket Musik Premium (baru, mulai 3 November 2026)", "amount_idr": 39000 }
+        ],
+        "total_idr": 239000
+      }
+    ]
+  }
+]
