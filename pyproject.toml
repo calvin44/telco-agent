@@ -6,6 +6,7 @@ readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
     "fastapi>=0.168.1",
+    "httpx2>=2.18.1",
     "openai>=3.70.0",
     "pydantic-settings>=2.16.4",
     "uvicorn[standard]>=0.57.0",
@@ -22,6 +23,10 @@ dev = [
 [build-system]
 requires = ["uv_build>=0.11.14,<0.12"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+# fake_telco is a separate test-double backend; the agent reaches it only over HTTP.
+module-name = ["telco_agent", "fake_telco"]
 
 [tool.ruff]
 line-length = 100

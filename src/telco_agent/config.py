@@ -20,6 +20,8 @@ class Settings(BaseSettings):
     # (it rejects "none" and "minimal"); other models may accept a lower one.
     openai_analysis_reasoning_effort: ReasoningEffort = "low"
     log_level: str = "INFO"
+    # Base URL of the telco CRM/billing backend (the fake one in development).
+    telco_backend_base_url: str = "http://localhost:8001"
 
 
 @lru_cache
